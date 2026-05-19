@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/stylesheet.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        /* Custom tweaks to elevate the Bootstrap look */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            padding: 120px 0;
+        }
+        .portfolio-card img {
+            transition: transform 0.3s ease;
+        }
+        .portfolio-card:hover img {
+            transform: scale(1.05);
+        }
+        .cv-timeline {
+            border-left: 3px solid #2a5298;
+            padding-left: 20px;
+            position: relative;
+        }
+        .cv-item::before {
+            content: '';
+            position: absolute;
+            left: -27px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #2a5298;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. NAVIGATION BAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase tracking-wider" href="#">[Your Name]</a>
+            <button class="navbar-expand" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-medium">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cv">CV / Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header class="hero-section text-white text-center text-md-start">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <p class="text-uppercase tracking-wide text-warning fw-bold mb-1">Welcome to my space</p>
+                    <h1 class="display-3 fw-bold mb-3">Hi, I'm [Your Name]</h1>
+                    <p class="lead mb-4">I build beautiful, highly functional web applications. Let's take a look at my work or dive straight into my background.</p>
+                    <div class="d-grid gap-2 d-md-flex">
+                        <a href="#projects" class="btn btn-warning btn-lg px-4 me-md-2 fw-semibold">View Projects</a>
+                        <a href="#cv" class="btn btn-outline-light btn-lg px-4">See My CV</a>
+                    </div>
+                </div>
+                <div class="col-md-5 text-center mt-5 mt-md-0">
+                    <!-- Replace with a 400x400 headshot or avatar -->
+                    <img src="https://via.placeholder.com/400" alt="Profile Headshot" class="img-fluid rounded-circle shadow-lg border border-4 border-white" style="max-width: 320px;">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. PROJECTS SECTION -->
+    <section id="projects" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">My Previous Projects</h2>
+                <div class="mx-auto bg-primary" style="height: 3px; width: 60px;"></div>
+                <p class="text-muted mt-2">A curated selection of things I've built recently.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 portfolio-card overflow-hidden">
+                        <img src="https://via.placeholder.com/600x400" class="card-img-top" alt="Project 1 Screenshot">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">E-Commerce Platform</h5>
+                            <p class="card-text text-muted flex-grow-1">A fully responsive e-commerce site utilizing Bootstrap 5 layouts, a clean custom cart layout, and light/dark mode UI elements.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary">HTML5</span>
+                                <span class="badge bg-secondary">Bootstrap 5</span>
+                                <span class="badge bg-secondary">JavaScript</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary btn-sm mt-auto w-100">View Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 portfolio-card overflow-hidden">
+                        <img src="https://via.placeholder.com/600x400" class="card-img-top" alt="Project 2 Screenshot">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Dashboard UI Kit</h5>
+                            <p class="card-text text-muted flex-grow-1">An interactive analytics dashboard built with Bootstrap's complex grid system, side navigation, and custom form inputs.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary">CSS3</span>
+                                <span class="badge bg-secondary">Bootstrap 5</span>
+                                <span class="badge bg-secondary">Charts.js</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary btn-sm mt-auto w-100">View Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 portfolio-card overflow-hidden">
+                        <img src="https://via.placeholder.com/600x400" class="card-img-top" alt="Project 3 Screenshot">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Task Management Web App</h5>
+                            <p class="card-text text-muted flex-grow-1">A kanban-style project board app featuring drag-and-drop interactions and clean Bootstrap modal forms for card creation.</p>
+                            <div class="mb-3">
+                                <span class="badge bg-secondary">Bootstrap 5</span>
+                                <span class="badge bg-secondary">Vue.js</span>
+                                <span class="badge bg-secondary">Firebase</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-primary btn-sm mt-auto w-100">View Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CV / EXPERIENCE SECTION -->
+    <section id="cv" class="py-5">
+        <div class="container py-4">
+            <div class="row">
+                <!-- Left Column: Summary & Download Button -->
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <h2 class="fw-bold">My CV & Experience</h2>
+                    <div class="bg-primary mb-3" style="height: 3px; width: 60px;"></div>
+                    <p class="text-muted">I've spent years honing my skills in web architecture and interactive UI layout designs. View a summary here, or download my comprehensive resume below.</p>
+                    <a href="#" class="btn btn-primary px-4 py-2 mt-2 shadow-sm"><i class="bi bi-download me-2"></i> Download Full CV (PDF)</a>
+                </div>
+
+                <!-- Right Column: Timeline -->
+                <div class="col-lg-8 ps-lg-5">
+                    <div class="cv-timeline">
+                        <!-- Job 1 -->
+                        <div class="cv-item position-relative mb-4 pb-2">
+                            <span class="text-primary fw-bold small">2024 - Present</span>
+                            <h5 class="fw-bold mt-1 mb-0">Senior Frontend Developer</h5>
+                            <p class="text-muted small mb-2">Tech Solutions Inc.</p>
+                            <p class="text-secondary">Lead a team of 4 developers to redesign the enterprise web portal using Bootstrap 5 components, reducing customer bounce rate by 22%.</p>
+                        </div>
+                        
+                        <!-- Job 2 -->
+                        <div class="cv-item position-relative mb-4 pb-2">
+                            <span class="text-primary fw-bold small">2021 - 2024</span>
+                            <h5 class="fw-bold mt-1 mb-0">Web Developer</h5>
+                            <p class="text-muted small mb-2">Pixel Perfect Studio</p>
+                            <p class="text-secondary">Built and launched over 25 client landing pages and responsive applications. Managed clean, accessible semantic HTML code bases.</p>
+                        </div>
+
+                        <!-- Job 3 -->
+                        <div class="cv-item position-relative mb-4 pb-2">
+                            <span class="text-primary fw-bold small">2018 - 2021</span>
+                            <h5 class="fw-bold mt-1 mb-0">Junior Web Designer</h5>
+                            <p class="text-muted small mb-2">Innovate Web Agency</p>
+                            <p class="text-secondary">Assisted with CSS layout formatting, UI cross-browser testing, and asset optimization for mobile performance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONTACT SECTION -->
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Get In Touch</h2>
+                <div class="mx-auto bg-warning" style="height: 3px; width: 60px;"></div>
+                <p class="text-muted mt-2">Have an interesting project or position available? Drop me a message.</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label text-light small">Your Name</label>
+                            <input type="text" class="form-control bg-secondary text-white border-0" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label text-light small">Email Address</label>
+                            <input type="email" class="form-control bg-secondary text-white border-0" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label text-light small">Your Message</label>
+                            <textarea class="form-control bg-secondary text-white border-0" id="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-warning w-100 fw-semibold mt-2 shadow">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER -->
+    <footer class="bg-black py-3 text-center text-muted small">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 [Your Name]. All rights reserved. Powered by Bootstrap 5.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 Bundle with Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
